@@ -1,0 +1,6 @@
+{
+  "Name": "Document understandig demo",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
